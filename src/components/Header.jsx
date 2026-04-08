@@ -4,8 +4,8 @@ import { Menu } from 'lucide-react';
 export function Header({ appUser, todayCount, onMenuClick }) {
   return (
     <header className="sticky top-0 z-50 border-b-4 border-red-700 bg-red-900 px-3 py-3 text-white shadow-lg">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3">
-        <div className="flex items-center space-x-3 min-w-0">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-3 md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] md:items-center">
+        <div className="flex min-w-0 items-center space-x-3">
           <button
             type="button"
             onClick={onMenuClick}
@@ -30,7 +30,14 @@ export function Header({ appUser, todayCount, onMenuClick }) {
             </div>
           </div>
         </div>
-        <div className="flex items-center gap-3">
+        <div className="flex justify-center md:px-4">
+          <div className="rounded-full border border-white/15 bg-white/10 px-4 py-2 text-center shadow-sm backdrop-blur-sm">
+            <div className="text-sm font-black uppercase tracking-[0.25em] text-white sm:text-base">
+              Smart Attendance Portal
+            </div>
+          </div>
+        </div>
+        <div className="flex items-center justify-start gap-3 md:justify-end">
           <div className="hidden sm:block text-sm text-red-200">{appUser?.name || ''}</div>
           <div
             title="Students marked present today (database)"
