@@ -3472,10 +3472,6 @@ export default function App() {
         )}
       </main>
 
-      <div className="pointer-events-none px-4 pb-4 text-center text-xs text-slate-400 select-none">
-        Developed by <span className="font-semibold text-slate-500">Shanmuk Patnala</span> | 22N71A6655 | CSE-AIML
-      </div>
-
       {/* MODALS */}
       {/* Send report result modal */}
       {showSendResultModal && sendReportResult && (
